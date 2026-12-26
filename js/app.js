@@ -5689,8 +5689,8 @@ Keep 4-8 topics, 2-5 subtopics each, realistic hours. Existing tracks: ${existin
   }
   function patchCalendarWeekIfVisible() {
     if (current !== "calendar") return false;
-    if (typeof Views.patchCalendarWeek !== "function") return false;
-    if (!Views.patchCalendarWeek()) return false;
+    if (typeof patchCalendarWeek !== "function") return false;
+    if (!patchCalendarWeek()) return false;
     calGridBind();
     return true;
   }
