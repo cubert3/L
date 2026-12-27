@@ -172,7 +172,7 @@ function calWeekGridMarkup() {
   </div>`;
 }
 
-Views.patchCalendarWeek = function () {
+function patchCalendarWeek() {
   const ui = (typeof UI !== "undefined") ? UI : {};
   if ((ui.calMode || "week") !== "week") return false;
   const old = document.getElementById("calGrid");
@@ -183,7 +183,7 @@ Views.patchCalendarWeek = function () {
   if (!neu) return false;
   old.replaceWith(neu);
   return true;
-};
+}
 
 function calWeek() {
   const s = Store.get();
